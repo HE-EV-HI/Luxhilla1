@@ -1,0 +1,514 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Luxhilla | Launching Soon</title>
+
+<meta name="description"
+content="Luxhilla is preparing something new. Discover our approach to European B2B trading and meaningful partnerships.">
+
+<meta name="theme-color" content="#F4F2ED">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===================================
+   GLOBAL SETTINGS
+=================================== */
+
+:root {
+    --background: #F4F2ED;
+    --brown: #493A24;
+    --brown-light: #665943;
+    --beige: #DDD1BB;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: var(--background);
+    color: var(--brown);
+}
+
+
+/* ===================================
+   HERO SECTION
+=================================== */
+
+.hero {
+
+    min-height: 85vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    padding: 35px 20px 70px;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+
+    radial-gradient(
+        ellipse at 12% 18%,
+        rgba(100, 91, 73, .13),
+        transparent 30%
+    ),
+
+    radial-gradient(
+        ellipse at 85% 65%,
+        rgba(243, 243, 243, 0.95),
+        transparent 40%
+    ),
+
+    radial-gradient(
+        ellipse at 45% 100%,
+        rgba(176, 163, 139, .12),
+        transparent 35%
+    ),
+
+    #b8810c;
+
+}
+
+
+/* Subtle background texture */
+
+.hero::before {
+
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            125deg,
+            transparent 30%,
+            rgba(255,255,255,.35) 45%,
+            transparent 65%
+        );
+
+    opacity: .7;
+    pointer-events: none;
+
+}
+
+
+/* ===================================
+   LOGO
+=================================== */
+
+.logo-container {
+
+    position: relative;
+    z-index: 2;
+
+    margin-bottom: auto;
+
+}
+
+.logo {
+
+    width: 175px;
+    max-height: 95px;
+
+    object-fit: contain;
+
+}
+
+
+/* ===================================
+   MAIN CONTENT
+=================================== */
+
+.hero-content {
+
+    position: relative;
+    z-index: 2;
+
+    margin-top: 100px;
+    margin-bottom: auto;
+
+    width: 100%;
+    max-width: 1000px;
+
+    animation: fadeIn 1.4s ease;
+
+}
+
+
+.hero h1 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(52px, 8vw, 82px);
+
+    font-weight: 300;
+
+    letter-spacing: 5px;
+
+    line-height: 1.15;
+
+    color: var(--brown);
+
+    margin-bottom: 20px;
+
+}
+
+
+.hero-subtitle {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(19px, 2.5vw, 25px);
+
+    letter-spacing: .3px;
+
+    color: var(--brown-light);
+
+    margin-bottom: 28px;
+
+}
+
+
+/* ===================================
+   BUTTON
+=================================== */
+
+.button-primary {
+
+    display: inline-block;
+
+    padding: 16px 38px;
+
+    background: var(--brown);
+
+    color: var(--white);
+
+    text-decoration: none;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 17px;
+
+    letter-spacing: .5px;
+
+    border-radius: 6px;
+
+    box-shadow: 0 3px 8px rgba(0,0,0,.18);
+
+    transition: all .3s ease;
+
+}
+
+.button-primary:hover {
+
+    background: #766044;
+
+    transform: translateY(-3px);
+
+}
+
+
+/* ===================================
+   INSIDER ACCESS SECTION
+=================================== */
+
+.insider-section {
+
+    background: var(--beige);
+
+    padding: 55px 20px 65px;
+
+    text-align: center;
+
+}
+
+
+.insider-section h2 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(35px, 5vw, 48px);
+
+    font-weight: 300;
+
+    letter-spacing: 2px;
+
+    color: var(--brown);
+
+    margin-bottom: 18px;
+
+}
+
+
+.insider-section p {
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    color: var(--brown-light);
+
+    max-width: 550px;
+
+    margin: 0 auto 25px;
+
+}
+
+
+/* ===================================
+   CONTACT LINK
+=================================== */
+
+.contact-link {
+
+    color: var(--brown);
+
+    font-size: 12px;
+
+    text-decoration: none;
+
+    letter-spacing: 1px;
+
+    border-bottom: 1px solid var(--brown);
+
+    padding-bottom: 5px;
+
+}
+
+
+/* ===================================
+   FOOTER
+=================================== */
+
+footer {
+
+    background: var(--brown);
+
+    color: #E5DED1;
+
+    padding: 20px;
+
+    text-align: center;
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* ===================================
+   ANIMATION
+=================================== */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* ===================================
+   RESPONSIVE DESIGN
+=================================== */
+
+@media (max-width: 600px) {
+
+    .hero {
+
+        min-height: 75vh;
+
+        padding-top: 30px;
+
+    }
+
+    .logo {
+
+        width: 145px;
+
+    }
+
+    .hero-content {
+
+        margin-top: 110px;
+
+    }
+
+    .hero h1 {
+
+        font-size: 46px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .hero-subtitle {
+
+        font-size: 19px;
+
+        line-height: 1.5;
+
+    }
+
+    .insider-section {
+
+        padding: 45px 20px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- ===================================
+     HERO / LAUNCHING SOON
+=================================== -->
+
+<main>
+
+<section class="hero">
+
+
+    <!-- COMPANY LOGO -->
+
+    <div class="logo-container">
+
+        <img
+            src="logo.png"
+            alt="Luxhilla logo"
+            class="logo"
+        >
+
+    </div>
+
+
+    <!-- MAIN MESSAGE -->
+
+    <div class="hero-content">
+
+        <h1>
+            LAUNCHING SOON
+        </h1>
+
+        <p class="hero-subtitle">
+
+            For Moments We Love
+
+        </p>
+
+        <a
+            href="mailto:luxhilla@proton.me"
+            class="button-primary"
+        >
+
+            Get in touch
+
+        </a>
+
+    </div>
+
+
+</section>
+
+
+<!-- ===================================
+     INSIDER ACCESS
+=================================== -->
+
+<section class="insider-section">
+
+    <h2>
+        BECOME OUR TRUSTED PARTNER
+    </h2>
+
+    <p>
+
+        A new chapter of unique moments is about to start. 
+
+        Invite us to discover your unique gifts in Ambiente / CW, ISM and Spielwarenmesse 2027!
+
+        Ready to showcase your knowledge?
+
+    </p>
+
+    <a
+        href="mailto:luxhilla@proton.me"
+        class="button-primary"
+    >
+
+        CONTACT LUXHILLA →
+
+    </a>
+
+</section>
+
+</main>
+
+
+<!-- ===================================
+     FOOTER
+=================================== -->
+
+<footer>
+
+    © <span id="year"></span> LUXHILLA.
+    ALL RIGHTS RESERVED.
+
+</footer>
+
+
+<script>
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+
+</body>
+
+</html>
